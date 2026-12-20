@@ -24,6 +24,37 @@ To write a Python program to calculate **Add, Sub & Division** using **Multiple 
    - Display the results of the three operations.
 
 ## 💻 Program 
-Add code here
-## Output Example
+...
+class Calculation1:
+    def Summation(self, a, b):
+        return a + b
 
+
+class Calculation2:
+    def Subtraction(self, a, b):
+        return a - b
+
+
+class Derived(Calculation1, Calculation2):
+    def Division(self, a, b):
+        return a / b
+
+
+num1 = float(input("Enter the first number: "))
+num2 = float(input("Enter the second number: "))
+
+calc = Derived()
+
+print("Addition:", calc.Summation(num1, num2))
+print("Subtraction:", calc.Subtraction(num1, num2))
+print("Division:", calc.Division(num1, num2))
+...
+## Output Example
+Enter the first number: 20
+Enter the second number: 4
+Addition: 24.0
+Subtraction: 16.0
+Division: 5.0
+## Result
+
+Thus, the Python program to perform Addition, Subtraction, and Division using Multiple Inheritance was executed successfully, and the output was verified.
